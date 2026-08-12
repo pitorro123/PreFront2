@@ -1,0 +1,106 @@
+.tarjeta-producto {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--bg);
+  cursor: pointer;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.tarjeta-producto:hover {
+  box-shadow: var(--shadow);
+  border-color: var(--accent-border);
+}
+
+.tarjeta-producto-imagen {
+  overflow: hidden;
+}
+
+.tarjeta-producto-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tarjeta-producto-info {
+  padding: 12px;
+}
+
+.tarjeta-producto-marca {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 4px;
+}
+
+.tarjeta-producto-nombre {
+  font-size: 16px;
+  margin: 0 0 6px;
+  color: var(--text-h);
+}
+
+.tarjeta-producto-talla,
+.tarjeta-producto-color {
+  font-size: 13px;
+  margin: 0 0 2px;
+}
+
+.tarjeta-producto-precio {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-h);
+  margin: 8px 0;
+}
+
+.tarjeta-producto-vendedor {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  margin: 0;
+}
+
+.icono-verificado {
+  color: var(--accent);
+}
+
+.tarjeta-producto-calificacion {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.icono-estrella {
+  color: #f5a623;
+}
+
+.tarjeta-producto.vista-cuadricula .tarjeta-producto-imagen {
+  height: 240px;
+}
+
+.tarjeta-producto.vista-cuadricula .tarjeta-producto-info {
+  text-align: left;
+}
+
+.tarjeta-producto.vista-lista {
+  display: flex;
+  gap: 16px;
+}
+
+.tarjeta-producto.vista-lista .tarjeta-producto-imagen {
+  flex-shrink: 0;
+  width: 160px;
+  height: 200px;
+}
+
+.tarjeta-producto.vista-lista .tarjeta-producto-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}

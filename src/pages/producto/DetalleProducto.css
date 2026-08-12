@@ -1,0 +1,8 @@
+.detalle-producto {
+  text-align: center;
+  padding: 60px 24px;
+}
+
+.detalle-producto a {
+  color: var(--accent);
+}

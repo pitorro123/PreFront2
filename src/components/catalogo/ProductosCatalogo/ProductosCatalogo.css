@@ -1,0 +1,17 @@
+.productos-cuadricula {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.productos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sin-resultados {
+  text-align: center;
+  padding: 40px 0;
+  color: var(--text);
+}
